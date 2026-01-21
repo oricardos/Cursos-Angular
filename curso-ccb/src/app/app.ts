@@ -6,10 +6,4 @@ import { Component, signal } from '@angular/core';
   standalone: false,
   styleUrl: './app.css'
 })
-export class App {
-
-  exibeHome: boolean = true;
-  destruir(){
-    this.exibeHome = false;
-  }
-}
+export class App {}

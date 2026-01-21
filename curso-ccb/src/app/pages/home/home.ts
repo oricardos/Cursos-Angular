@@ -1,4 +1,4 @@
-import { Component, OnDestroy } from '@angular/core';
+import { Component, DoCheck, OnDestroy } from '@angular/core';
 
 @Component({
   selector: 'app-home',
@@ -6,8 +6,23 @@ import { Component, OnDestroy } from '@angular/core';
   templateUrl: './home.html',
   styleUrl: './home.css',
 })
-export class Home implements OnDestroy {
+export class Home implements OnDestroy, DoCheck {
   ngOnDestroy(): void {
     console.log('componente home destruido')
+  }
+
+  ngDoCheck(): void {
+    console.log('uma mudança foi feita')
+  }
+
+    num: number = 0;
+
+  remover(){
+    if(this.num === 0) return;
+    this.num--;
+  }
+
+  adicionar(){
+    this.num++
   }
 }

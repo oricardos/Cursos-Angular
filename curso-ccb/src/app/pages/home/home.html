@@ -1,4 +1,8 @@
 <div class="container mt-5">
-  <p>home works!</p>
+  <div class="d-flex gap-2 align-items-center">
+   <button (click)="remover()" class="btn btn-primary" [disabled]="num === 0">Remover</button>
+   <p class="my-0 mx-2">{{num}}</p>
+   <button (click)="adicionar()" class="btn btn-primary">Adicionar</button>
+ </div>
 </div>
 
