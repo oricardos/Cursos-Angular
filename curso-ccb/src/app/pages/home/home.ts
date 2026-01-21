@@ -1,0 +1,13 @@
+import { Component, OnDestroy } from '@angular/core';
+
+@Component({
+  selector: 'app-home',
+  standalone: false,
+  templateUrl: './home.html',
+  styleUrl: './home.css',
+})
+export class Home implements OnDestroy {
+  ngOnDestroy(): void {
+    console.log('componente home destruido')
+  }
+}
